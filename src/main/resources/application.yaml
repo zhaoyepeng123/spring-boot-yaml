@@ -1,0 +1,21 @@
+teacher:
+  name: "赵老师"
+  age: 18
+  sex: "男"
+  students:
+    # 学生1
+    - name: "小王"
+      age: 12
+      sex: "男"
+      scores:
+        "语文": 85
+        "数学": 90
+        "英语": 52
+    # 学生2
+    - name: "小李"
+      age: 15
+      sex: "女"
+      scores:
+        "语文": 90
+        "数学": 92
+        "英语": 85
